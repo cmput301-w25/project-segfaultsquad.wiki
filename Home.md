@@ -1,4 +1,4 @@
-Welcome to the Segfault Squad's project wiki! Here we keep track of meeting notes etc.
+Welcome to the SegfaultSquad's project wiki! Here we keep track of meeting notes etc.
 
 ***
 

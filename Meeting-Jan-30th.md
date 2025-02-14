@@ -1,0 +1,6 @@
+- Introduced to Lab TA/Project Manager Krish. From now on, lab sessions are mandatory. 
+- Created the following:
+  - Github repo
+  - Wiki page
+  - Project Board
+  - Android Studio App Initialization

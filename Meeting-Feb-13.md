@@ -1,0 +1,3 @@
+- Formed initial partial user stories into the backlog (Manraj, Suryansh, and Mengyang)
+- Began discussion regarding risk-level of stories and planned risk assignments (Manraj, Suryansh, Ayaan)     
+- Created meeting notes and updated home wiki pages (Ayaan)

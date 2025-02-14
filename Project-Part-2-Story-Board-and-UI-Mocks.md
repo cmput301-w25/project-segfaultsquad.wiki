@@ -1,6 +1,7 @@
 # Project Part 2
 ## CRC
-![CRC](https://github.com/cmput301-w25/project-segfaultsquad/blob/main/docs/CRC/CRC_Project_Part_2.PNG)
+![CRC](https://github.com/cmput301-w25/project-segfaultsquad/blob/main/docs/CRC/CRC_Project_Part_2_1.PNG)
+![CRC](https://github.com/cmput301-w25/project-segfaultsquad/blob/main/docs/CRC/CRC_Project_Part_2_2.PNG)
 
 ## Story Board
 

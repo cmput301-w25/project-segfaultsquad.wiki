@@ -20,4 +20,4 @@
 
 ### Citations for Software Used
 * [Figma](https://www.figma.com) to create mockups
-* [Lucid Diagrams](https://lucid.co/?_gl=1*78sa8v*_gcl_au*MTk4MTYwNDE0NS4xNzM5NTEyNDcy*_ga*NjcyNTYyMDA0LjE3Mzk1MTI0NzM.*_ga_MPV5H3XMB5*MTczOTUxMjQ3Mi4xLjAuMTczOTUxMjQ3Mi4wLjAuMA..) to create storyboards
+* [Lucid Diagrams](https://lucid.co/?_gl=1*78sa8v*_gcl_au*MTk4MTYwNDE0NS4xNzM5NTEyNDcy*_ga*NjcyNTYyMDA0LjE3Mzk1MTI0NzM.*_ga_MPV5H3XMB5*MTczOTUxMjQ3Mi4xLjAuMTczOTUxMjQ3Mi4wLjAuMA..) to create storyboards and CRC cards

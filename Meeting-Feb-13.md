@@ -1,7 +1,10 @@
 - Formed initial partial user stories into the backlog (Manraj, Suryansh, and Mengyang)
 - Began discussion regarding risk-level of stories and planned risk assignments (Manraj, Suryansh, Ayaan)     
 - Initialized meeting notes and added to wiki pages (Ayaan)
-- Created estimates and milestones for project board (Ayaan, Manraj)
+- Created estimates and milestones for project board (Ayaan, Manraj, Suryansh)
+- Created and Uploaded Storyboard Sequence diagram (Menyang, Suryansh)
+- Created and uploaded UI Mocks and screens (Suryansh)
+- Created and uploaded CRC Cards (Suryansh, Menyang)
 
 - Meeting with TA
   - Put down milestones 40% for created issues 
@@ -9,4 +12,4 @@
   - Tags being attached
   - Attach every deliverable to wiki
   - Story board has to flow thru every page
-  - No link should be external to GitHub (attach images)
+  - No link should be external to GitHub (attach images through repo)

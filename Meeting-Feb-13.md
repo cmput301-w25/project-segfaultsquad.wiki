@@ -2,6 +2,8 @@
 - Began discussion regarding risk-level of stories and planned risk assignments (Manraj, Suryansh, Ayaan)     
 - Initialized meeting notes and added to wiki pages (Ayaan)
 - Created estimates and milestones for project board (Ayaan, Manraj, Suryansh)
+- Completed partial user stories (Manraj, Ayaan)
+- Converted Requirements to sub-issues (Manraj, Ayaan, Suryansh) 
 - Created and Uploaded Storyboard Sequence diagram (Menyang, Suryansh)
 - Created and uploaded UI Mocks and screens (Suryansh)
 - Created and uploaded CRC Cards (Suryansh, Menyang)

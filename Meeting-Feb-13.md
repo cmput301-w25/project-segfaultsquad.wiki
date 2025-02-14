@@ -1,6 +1,6 @@
 - Formed initial partial user stories into the backlog (Manraj, Suryansh, and Mengyang)
 - Began discussion regarding risk-level of stories and planned risk assignments (Manraj, Suryansh, Ayaan)     
-- Created meeting notes and added to wiki pages (Ayaan)
+- Initialized meeting notes and added to wiki pages (Ayaan)
 - Created estimates and milestones for project board (Ayaan, Manraj)
 
 - Meeting with TA

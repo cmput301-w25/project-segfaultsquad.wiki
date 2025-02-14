@@ -1,3 +1,12 @@
 - Formed initial partial user stories into the backlog (Manraj, Suryansh, and Mengyang)
 - Began discussion regarding risk-level of stories and planned risk assignments (Manraj, Suryansh, Ayaan)     
-- Created meeting notes and updated home wiki pages (Ayaan)
+- Created meeting notes and added to wiki pages (Ayaan)
+- Created estimates and milestones for project board (Ayaan, Manraj)
+
+- Meeting with TA
+  - Put down milestones 40% for created issues 
+  - Estimates are good to go
+  - Tags being attached
+  - Attach every deliverable to wiki
+  - Story board has to flow thru every page
+  - No link should be external to GitHub (attach images)

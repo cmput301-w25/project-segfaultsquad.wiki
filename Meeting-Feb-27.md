@@ -6,13 +6,13 @@
   - Create Mood Event (needs to be pushed)
 
 - To do:
-  - Following / Unfollowing
-  - Creating Account - signing in, logging out
-  - Image Upload
-  - Image Reason Upload
-  - Mood Details
-  - Mood History Filter
-  - Read through firebase docs and how you can do offline capability
+  - Following / Unfollowing (Ayaan)
+  - Creating Account - signing in, logging out (Botsian)
+  - Image Upload (Suryansh)
+  - Image Reason Upload (Suryansh; done)
+  - Mood Details (Manraj)
+  - Mood History Filter (Suryansh)
+  - Read through firebase docs and how you can do offline capability (Mengyang)
     - storing local copy won't work if many many users
   - 
 
@@ -30,7 +30,7 @@
 
 - Discussed wow feature
   - Log in feature
-  - Splash screen
+  - Splash screen (not enough for wow)
   - Mood Analytics
     - have awesome animations, make it crazy nice looking
     - mood wrapped

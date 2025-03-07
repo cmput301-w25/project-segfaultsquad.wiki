@@ -10,11 +10,16 @@
 
 
 ## UI Mockup
+### My Mood History
 ![missing resource](https://github.com/cmput301-w25/project-segfaultsquad/blob/main/docs/UI/Screen%20Image%201.png)
-![missing resource](https://github.com/cmput301-w25/project-segfaultsquad/blob/main/docs/UI/Screen%20Image%202.png)
+### Creating a New MoodEvent
 ![missing resource](https://github.com/cmput301-w25/project-segfaultsquad/blob/main/docs/UI/Screen%20Image%205.png)
-![missing resource](https://github.com/cmput301-w25/project-segfaultsquad/blob/main/docs/UI/Screen%20Image%204.png)
+### Map of Moods
 ![missing resource](https://github.com/cmput301-w25/project-segfaultsquad/blob/main/docs/UI/Screen%20Image%203.png)
+### Mood Details
+![missing resource](https://github.com/cmput301-w25/project-segfaultsquad/blob/main/docs/UI/Screen%20Image%202.png)
+# Following Moods
+![missing resource](https://github.com/cmput301-w25/project-segfaultsquad/blob/main/docs/UI/Screen%20Image%204.png)
 
 
 

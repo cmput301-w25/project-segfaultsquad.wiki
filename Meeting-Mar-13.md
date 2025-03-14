@@ -25,6 +25,13 @@
   - Make new issues for new reqs/update old issues
   - Landing page should be public posts of people you follow
 
+- TA feedback:
+  - keep icons on navbar consistent
+  - MAYBE: dont display coords in mood details view
+  - Optional: make the date dynamically chooseable
+  - Optional: make multiple moods selectable in the filter by mood
+  - Optional: allow to see mood analytics for all users
+
 - Note: DO NOT OPEN FIREBASE DOCUMENTS WITH IMAGES OR USER PROFILE IMAGES
 
 - Properly merge the code on Sunday meet

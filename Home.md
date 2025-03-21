@@ -2,6 +2,8 @@ Welcome to the SegfaultSquad's project wiki! Here we keep track of meeting notes
 
 - Projects 
   - [Part 2](https://github.com/cmput301-w25/project-segfaultsquad/wiki/Project-Part-2-Story-Board-and-UI-Mocks)
+  - [Part 3](https://github.com/cmput301-w25/project-segfaultsquad/wiki/Part-3)
+  - [Part 4](https://github.com/cmput301-w25/project-segfaultsquad/wiki/Part-4)
 
 - Meeting Notes
   - [Jan 31st](https://github.com/cmput301-w25/project-segfaultsquad/wiki/Meeting-Jan-30)

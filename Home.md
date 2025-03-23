@@ -14,3 +14,5 @@ Welcome to the SegfaultSquad's project wiki! Here we keep track of meeting notes
   - [Mar 13th](https://github.com/cmput301-w25/project-segfaultsquad/wiki/Meeting-Mar-13)
   - [Mar 9th](https://github.com/cmput301-w25/project-segfaultsquad/wiki/Meeting-Mar-16)
   - [Mar 20th](https://github.com/cmput301-w25/project-segfaultsquad/wiki/Meeting-Mar-20)
+  - [Mar 23rd](https://github.com/cmput301-w25/project-segfaultsquad/wiki/Meeting-Mar-23)
+  - [Mar 26th](https://github.com/cmput301-w25/project-segfaultsquad/wiki/Meeting-Mar-26)

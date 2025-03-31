@@ -10,25 +10,7 @@
 
 
 ## UI Mockup
-### My Mood History
-![missing resource](https://github.com/cmput301-w25/project-segfaultsquad/blob/main/docs/UI/Screen%20Image%201.png)
-### Creating a New MoodEvent
-![missing resource](https://github.com/cmput301-w25/project-segfaultsquad/blob/main/docs/UI/Screen%20Image%205.png)
-### Map of Moods
-![missing resource](https://github.com/cmput301-w25/project-segfaultsquad/blob/main/docs/UI/Screen%20Image%203.png)
-### Mood Details
-![missing resource](https://github.com/cmput301-w25/project-segfaultsquad/blob/main/docs/UI/Screen%20Image%202.png)
-### Following Moods
-![missing resource](https://github.com/cmput301-w25/project-segfaultsquad/blob/main/docs/UI/Screen%20Image%204.png)
-### Profile Page
-![missing resource](https://github.com/cmput301-w25/project-segfaultsquad/blob/main/docs/UI/Screen%20Image%207.png)
-### Mood Analytics Page
-![missing resource](https://github.com/cmput301-w25/project-segfaultsquad/blob/main/docs/UI/Screen%20Image%206.png)
-### Followers List
-![missing resource](https://github.com/cmput301-w25/project-segfaultsquad/blob/main/docs/UI/Screen%20Image%208.png)
-### Following List
-![missing resource](https://github.com/cmput301-w25/project-segfaultsquad/blob/main/docs/UI/Screen%20Image%209.png)
-
+![UI Mockup](https://github.com/cmput301-w25/project-segfaultsquad/blob/main/docs/User Interface/Comments.png)
 
 
 ### Citations for Software Used

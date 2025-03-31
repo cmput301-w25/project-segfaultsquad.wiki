@@ -20,7 +20,7 @@
 ![UI Mockup](https://github.com/cmput301-w25/project-segfaultsquad/blob/main/docs/User%20Interface/Edit%20Mood.png))
 
 ### Follow Requests
-![UI Mockup](https://github.com/cmput301-w25/project-segfaultsquad/blob/main/docs/User%20Interface/Follow%Requests))
+![UI Mockup](https://github.com/cmput301-w25/project-segfaultsquad/blob/main/docs/User%20Interface/Follow%20Requests))
 
 ### Followers
 ![UI Mockup](https://github.com/cmput301-w25/project-segfaultsquad/blob/main/docs/User%20Interface/Followers.png))

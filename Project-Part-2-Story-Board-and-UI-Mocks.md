@@ -6,7 +6,9 @@
 
 
 ## Story Board
+![Storyboard Pt 4](https://github.com/cmput301-w25/project-segfaultsquad/blob/main/docs/Storyboards/StoryBoard.png)
 ![Story Board](https://github.com/cmput301-w25/project-segfaultsquad/blob/main/docs/Storyboards/Project%20Story%20Board.png)
+
 
 
 ## UI Mockup

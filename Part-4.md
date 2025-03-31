@@ -2,7 +2,7 @@
 ![UML Project Part 4](https://github.com/cmput301-w25/project-segfaultsquad/blob/main/docs/UML-Part-4.png)
 
 # Story Board
-![Storyboard]((https://github.com/cmput301-w25/project-segfaultsquad/blob/main/docs/Storyboards/StoryBoard.png)
+![Storyboard](https://github.com/cmput301-w25/project-segfaultsquad/blob/main/docs/Storyboards/StoryBoard.png)
 
 ## UI Mockup
 ### Comments

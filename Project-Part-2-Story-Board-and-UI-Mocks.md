@@ -39,7 +39,7 @@
 ![UI Mockup](https://github.com/cmput301-w25/project-segfaultsquad/blob/main/docs/User%20Interface/Mood%20Map.png))
 
 ### Mood Analytics
-![UI Mockup](https://github.com/cmput301-w25/project-segfaultsquad/blob/main/docs/User%20Interface/Mood_analytics.png))
+![UI Mockup](https://github.com/cmput301-w25/project-segfaultsquad/blob/main/docs/User%20Interface/Mood_Analytics.png)
 
 ### Mood Details
 ![UI Mockup](https://github.com/cmput301-w25/project-segfaultsquad/blob/main/docs/User%20Interface/Mood_details.png))

@@ -10,6 +10,46 @@
 
 
 ## UI Mockup
+### Comments
+![UI Mockup](https://github.com/cmput301-w25/project-segfaultsquad/blob/main/docs/User%20Interface/Comments.png))
+
+### Create Mood
+![UI Mockup](https://github.com/cmput301-w25/project-segfaultsquad/blob/main/docs/User%20Interface/Comments.png))
+
+### Edit Mood
+![UI Mockup](https://github.com/cmput301-w25/project-segfaultsquad/blob/main/docs/User%20Interface/Comments.png))
+
+### Follow Requests
+![UI Mockup](https://github.com/cmput301-w25/project-segfaultsquad/blob/main/docs/User%20Interface/Comments.png))
+
+### Followers
+![UI Mockup](https://github.com/cmput301-w25/project-segfaultsquad/blob/main/docs/User%20Interface/Comments.png))
+
+### Following
+![UI Mockup](https://github.com/cmput301-w25/project-segfaultsquad/blob/main/docs/User%20Interface/Comments.png))
+
+### Following Account
+![UI Mockup](https://github.com/cmput301-w25/project-segfaultsquad/blob/main/docs/User%20Interface/Comments.png))
+
+### Login Page
+![UI Mockup](https://github.com/cmput301-w25/project-segfaultsquad/blob/main/docs/User%20Interface/Comments.png))
+
+### Mood Map
+![UI Mockup](https://github.com/cmput301-w25/project-segfaultsquad/blob/main/docs/User%20Interface/Comments.png))
+
+### Mood Analytics
+![UI Mockup](https://github.com/cmput301-w25/project-segfaultsquad/blob/main/docs/User%20Interface/Comments.png))
+
+### Mood Details
+![UI Mockup](https://github.com/cmput301-w25/project-segfaultsquad/blob/main/docs/User%20Interface/Comments.png))
+
+### Mood History
+![UI Mockup](https://github.com/cmput301-w25/project-segfaultsquad/blob/main/docs/User%20Interface/Comments.png))
+
+### Profile
+![UI Mockup](https://github.com/cmput301-w25/project-segfaultsquad/blob/main/docs/User%20Interface/Comments.png))
+
+### Searched Profile
 ![UI Mockup](https://github.com/cmput301-w25/project-segfaultsquad/blob/main/docs/User%20Interface/Comments.png))
 
 

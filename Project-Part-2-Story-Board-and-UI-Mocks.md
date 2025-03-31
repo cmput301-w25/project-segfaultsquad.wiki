@@ -10,7 +10,7 @@
 
 
 ## UI Mockup
-![UI Mockup](https://github.com/cmput301-w25/project-segfaultsquad/blob/main/docs/User Interface/Comments.png)
+![UI Mockup](https://github.com/cmput301-w25/project-segfaultsquad/blob/main/docs/UserInterface/Comments.png)
 
 
 ### Citations for Software Used
